@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, STR MATEI BASARAB, NR.13-15, ET.6 |
 | Website | [https://logifuture.com](https://logifuture.com) |
 | Careers | [https://apply.workable.com/logifuture/](https://apply.workable.com/logifuture/) |
-| Last Scraped | 2026-12-05 |
+| Last Scraped | 2026-12-06 |
 
 ## Current Job Listings (4)
 
-_Generated: 2026-12-05T14:45:41.719168+00:00_
+_Generated: 2026-12-06T14:45:08.241645+00:00_
 
 ### Product Manager
 

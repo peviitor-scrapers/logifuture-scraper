@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-05T14:45:39.777060+00:00",
+  "validatedAt": "2026-12-06T14:45:04.694192+00:00",
   "source": "ANAF",
   "brand": "Logifuture",
   "anaf": {
@@ -56,7 +56,25 @@
     "onrcStatus": 0,
     "onrcStatusLabel": "Funcțiune"
   },
-  "peviitor": null,
+  "peviitor": {
+    "id": "49014718",
+    "company": "LOGIFUTURE S.R.L.",
+    "brand": "Logifuture",
+    "status": "activ",
+    "location": [
+      "MUNICIPIUL BUCUREŞTI, SECTOR 3, STR MATEI BASARAB, NR.13-15, ET.6"
+    ],
+    "website": [
+      "https://logifuture.com"
+    ],
+    "career": [
+      "https://apply.workable.com/logifuture/"
+    ],
+    "lastScraped": "2026-12-05",
+    "scraperFile": "https://github.com/amaliatanase/logifuture-scraper/actions/workflows/scrape.yml",
+    "_version_": 1883747846654525440,
+    "_root_": "49014718"
+  },
   "summary": {
     "company": "LOGIFUTURE S.R.L.",
     "cif": "49014718",
