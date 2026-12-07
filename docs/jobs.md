@@ -10,22 +10,15 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, STR MATEI BASARAB, NR.13-15, ET.6 |
 | Website | [https://logifuture.com](https://logifuture.com) |
 | Careers | [https://apply.workable.com/logifuture/](https://apply.workable.com/logifuture/) |
-| Last Scraped | 2026-12-06 |
+| Last Scraped | 2026-12-07 |
 
-## Current Job Listings (4)
+## Current Job Listings (3)
 
-_Generated: 2026-12-06T14:45:08.241645+00:00_
+_Generated: 2026-12-07T17:38:48.147814+00:00_
 
 ### Product Manager
 
 - **URL:** [https://apply.workable.com/j/DA90D9BDF6](https://apply.workable.com/j/DA90D9BDF6)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
-### Senior .Net Framework Back End Developer
-
-- **URL:** [https://apply.workable.com/j/05982E2322](https://apply.workable.com/j/05982E2322)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
