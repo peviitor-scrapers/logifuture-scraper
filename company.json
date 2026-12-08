@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-07T17:38:44.082653+00:00",
+  "validatedAt": "2026-12-08T17:15:54.435862+00:00",
   "source": "ANAF",
   "brand": "Logifuture",
   "anaf": {
@@ -62,9 +62,7 @@
     "brand": "Logifuture",
     "status": "activ",
     "location": [
-      "judet: Bucureşti",
-      "localitate: Bucureşti Sectorul 3",
-      "adresa: România, Bucureşti, Bucureşti Sectorul 3, MATEI BASARAB, 13-15, 6, 3"
+      "MUNICIPIUL BUCUREŞTI, SECTOR 3, STR MATEI BASARAB, NR.13-15, ET.6"
     ],
     "website": [
       "https://logifuture.com"
@@ -72,12 +70,9 @@
     "career": [
       "https://apply.workable.com/logifuture/"
     ],
-    "lastScraped": "2026-12-06",
+    "lastScraped": "2026-12-07",
     "scraperFile": "https://github.com/amaliatanase/logifuture-scraper/actions/workflows/scrape.yml",
-    "brands": [
-      "Logifuture"
-    ],
-    "_version_": 1883905374120050688,
+    "_version_": 1883939929992462336,
     "_root_": "49014718"
   },
   "summary": {
