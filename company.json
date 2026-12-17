@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-16T16:22:18.982073+00:00",
+  "validatedAt": "2026-12-17T11:58:09.180955+00:00",
   "source": "ANAF",
   "brand": "Logifuture",
   "anaf": {
@@ -74,7 +74,7 @@
     "scraperFile": "https://github.com/amaliatanase/logifuture-scraper/actions/workflows/scrape.yml",
     "blocked": "no",
     "noscraper": "no",
-    "_version_": 1884694933352218624,
+    "_version_": 1884750494866341888,
     "_root_": "49014718"
   },
   "summary": {
