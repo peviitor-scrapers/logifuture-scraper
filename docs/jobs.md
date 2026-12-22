@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, STR MATEI BASARAB, NR.13-15, ET.6 |
 | Website | [https://logifuture.com](https://logifuture.com) |
 | Careers | [https://apply.workable.com/logifuture/](https://apply.workable.com/logifuture/) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
-## Current Job Listings (3)
+## Current Job Listings (4)
 
-_Generated: 2026-12-21T13:37:55.547154+00:00_
+_Generated: 2026-12-22T13:01:07.829326+00:00_
 
 ### Product Manager
 
@@ -33,6 +33,13 @@ _Generated: 2026-12-21T13:37:55.547154+00:00_
 ### Software Development Manager
 
 - **URL:** [https://apply.workable.com/j/8873DA7642](https://apply.workable.com/j/8873DA7642)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
+- **Status:** scraped
+
+### Solutions Architect
+
+- **URL:** [https://apply.workable.com/j/65729E93B0](https://apply.workable.com/j/65729E93B0)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
