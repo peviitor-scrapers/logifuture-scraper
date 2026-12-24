@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-23T12:45:47.177980+00:00",
+  "validatedAt": "2026-12-24T12:51:42.884656+00:00",
   "source": "ANAF",
   "brand": "Logifuture",
   "anaf": {
@@ -70,11 +70,11 @@
     "career": [
       "https://apply.workable.com/logifuture/"
     ],
-    "lastScraped": "2026-12-22",
+    "lastScraped": "2026-12-23",
     "scraperFile": "https://github.com/amaliatanase/logifuture-scraper/actions/workflows/scrape.yml",
     "blocked": "no",
     "noscraper": "no",
-    "_version_": 1885281415734493184,
+    "_version_": 1885371050097639424,
     "_root_": "49014718"
   },
   "summary": {
